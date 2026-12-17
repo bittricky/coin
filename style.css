@@ -1,0 +1,43 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  min-height: 100vh;
+  background: #190703;
+}
+
+.holy-coin {
+  display: block;
+  position: relative;
+  overflow: hidden;
+  background: #190703;
+}
+
+.holy-coin--full {
+  height: 100vh;
+  height: 100dvh;
+}
+
+.holy-coin canvas {
+  display: block;
+  touch-action: pan-y;
+}
+
+.holy-coin p {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 16px;
+  margin: 0;
+  text-align: center;
+  color: #ffe6c4;
+  font-size: 1.3rem;
+  letter-spacing: 0.2em;
+  pointer-events: none;
+}

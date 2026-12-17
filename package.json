@@ -1,0 +1,31 @@
+{
+  "name": "coin",
+  "version": "1.0.0",
+  "author": "Mitul Patel",
+  "description": "A spinning holy coin",
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "clean": "rm -rf dist",
+    "dev": "vite",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "0.160.0"
+  },
+  "devDependencies": {
+    "autoprefixer": "10.7.1",
+    "liquidjs": "10.31.0",
+    "postcss": "8.5.34",
+    "postcss-preset-env": "11.6.3",
+    "vite": "8.4.2"
+  },
+  "browserslist": [
+    ">0.5%",
+    "last 2 versions",
+    "not dead",
+    "not op_mini all"
+  ],
+  "keywords": [],
+  "license": "ISC"
+}

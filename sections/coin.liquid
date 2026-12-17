@@ -1,0 +1,29 @@
+{%- comment -%}
+  Holy Coin: a spinning gold coin. Add it from the theme editor.
+{%- endcomment -%}
+
+<holy-coin
+  id="HolyCoin-{{ section.id }}"
+  class="holy-coin{% if section.settings.full_screen %} holy-coin--full{% endif %}"
+  data-speed="{{ section.settings.spin_speed }}"
+  {%- unless section.settings.full_screen %} style="height: {{ section.settings.height }}px"{% endunless %}
+>
+  {%- if section.settings.hint != blank -%}
+    <p>{{ section.settings.hint | escape }}</p>
+  {%- endif -%}
+</holy-coin>
+
+<script type="module" src="{{ 'gold.js' | asset_url }}"></script>
+
+{% schema %}
+{
+  "name": "Holy coin",
+  "settings": [
+    { "type": "checkbox", "id": "full_screen", "label": "Full screen", "default": true },
+    { "type": "range", "id": "height", "label": "Height", "min": 300, "max": 900, "step": 20, "unit": "px", "default": 560 },
+    { "type": "range", "id": "spin_speed", "label": "Spin speed", "min": 0, "max": 20, "step": 1, "default": 7 },
+    { "type": "text", "id": "hint", "label": "Hint text", "default": "DRAG TO SPIN · TAP TO BLESS" }
+  ],
+  "presets": [{ "name": "Holy coin" }]
+}
+{% endschema %}

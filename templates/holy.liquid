@@ -1,0 +1,17 @@
+{% comment %}
+The Holy
+{% endcomment %}
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Holy Coin</title>
+    {{ '/style.css' | stylesheet_tag }}
+    {{ content_for_header }}
+  </head>
+  <body class="holy">
+    {% section 'coin' %}
+  </body>
+</html>
