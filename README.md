@@ -2,8 +2,6 @@
 
 A spinning gold coin rendered in [Three.js](https://threejs.org/), with tinted rays, rising sparks, and bloom. Built with [LiquidJS](https://liquidjs.com/) templating and [Vite](https://vite.dev/).
 
-Drag to spin, tap to bless.
-
 ## Getting Started
 
 Requires Node.js 22 and pnpm.

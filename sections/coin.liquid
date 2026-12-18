@@ -8,9 +8,6 @@
   data-speed="{{ section.settings.spin_speed }}"
   {%- unless section.settings.full_screen %} style="height: {{ section.settings.height }}px"{% endunless %}
 >
-  {%- if section.settings.hint != blank -%}
-    <p>{{ section.settings.hint | escape }}</p>
-  {%- endif -%}
 </holy-coin>
 
 <script type="module" src="{{ 'gold.js' | asset_url }}"></script>

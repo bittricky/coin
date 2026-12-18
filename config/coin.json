@@ -1,6 +1,5 @@
 {
   "full_screen": true,
   "height": 560,
-  "spin_speed": 7,
-  "hint": "DRAG TO SPIN · TAP TO BLESS"
+  "spin_speed": 7
 }
