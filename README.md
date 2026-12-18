@@ -1,5 +1,7 @@
 # Coin
 
+> Gain or loss, what is worse? - Lao Tzu
+
 A spinning gold coin rendered in [Three.js](https://threejs.org/), with tinted rays, rising sparks, and bloom. Built with [LiquidJS](https://liquidjs.com/) templating and [Vite](https://vite.dev/).
 
 ## Getting Started
@@ -40,7 +42,6 @@ Edit `config/coin.json`:
 | `full_screen` | Fill the viewport                         | `true`                        |
 | `height`      | Height in px when `full_screen` is false  | `560`                         |
 | `spin_speed`  | Idle spin speed (0–20)                    | `7`                           |
-| `hint`        | Text shown at the bottom (blank to hide)  | `DRAG TO SPIN · TAP TO BLESS` |
 
 ## Scripts
 
